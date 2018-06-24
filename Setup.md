@@ -1,4 +1,3 @@
-# Setup
 To setup PADD with a PiTFT+ screen:
 
 ## Setup Your Pi

@@ -1,5 +1,3 @@
-# PADD
-
 PADD (formerly Chronometer2) is a more expansive version of the original chronometer.sh that is included with [Pi-Hole](https://pi-hole.net). PADD provides in-depth information about your Pi-hole.
 
 PADD is optimized for a 60x22 character display:

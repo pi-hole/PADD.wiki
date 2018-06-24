@@ -1,4 +1,3 @@
-## FAQ
 1. What screens are supported?
 
    PADD has only been "officially" tested on a 3.5" PiTFT display. It also works on any terminal emulator (Terminal.app, iTerm, PuTTY, etc.). It has also been in use by other users on several other third-party displays.
