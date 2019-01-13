@@ -20,7 +20,7 @@
     No. My Pi-hole, and by extension my PADD, runs in my house with the following goals:
 
     - don’t screw up the internet for for my work-from-home/VPN setup, and
-    - don’t screw up the internet for my wife (happy wife, happy life).
+    - don’t screw up the internet.
 
     For those reasons, PADD will only ever support the latest stable release of Pi-hole.
 
