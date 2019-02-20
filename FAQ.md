@@ -1,14 +1,14 @@
 1. ***X* is broken, can you fix it?!**
 
-    Probably, please create a [new issue](https://github.com/jpmck/PADD/issues/new/choose) on the repo for me to look at it.
+    Probably… please create a [Bug Report](https://github.com/jpmck/PADD/issues/new?template=bug_report.md) on the repo for me to look at it.
 
 2. **Can you add *X* to PADD?**
 
-    Maybe… please create a [new issue](https://github.com/jpmck/PADD/issues/new/choose) on the repo for me to look at it.
+    Maybe… please create a [Feature Request](https://github.com/jpmck/PADD/issues/new?template=feature_request.md) on the repo for me to look at it.
 
 3. **I think I fixed *X*. Can I add it to PADD?**
 
-    Sure, make a new Pull request and I’ll take a look.
+    Sure… make a new [Pull Request](https://github.com/jpmck/PADD/pulls) and I’ll take a look.
 
 4. **What screens are supported?**
 
@@ -43,4 +43,4 @@
    You can send me a message on [Reddit](https://reddit.com/user/jpmck) or send me an email at
    `jim at jpmck dot com`.
 
-   (**Note:** If you’re experiencing a problem with PADD or would like a feature added, please just create a [new issue](https://github.com/jpmck/PADD/issues/new/choose) on the repo.)
+   (**Note:** If you’re experiencing a problem with PADD or would like a feature added, *please just create a [new issue](https://github.com/jpmck/PADD/issues/new/choose) on the repo*!)
