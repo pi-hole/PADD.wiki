@@ -1,10 +1,13 @@
 1. ***X* is broken, can you fix it?!**
+
     Probably, please create a [new issue](https://github.com/jpmck/PADD/issues/new/choose) on the repo for me to look at it.
 
 2. **Can you add *X* to PADD?**
+
     Maybe… please create a [new issue](https://github.com/jpmck/PADD/issues/new/choose) on the repo for me to look at it.
 
 3. **I think I fixed *X*. Can I add it to PADD?**
+
     Sure, make a new Pull request and I’ll take a look.
 
 4. **What screens are supported?**
@@ -17,12 +20,12 @@
 
    - **I’m on the beta version of Pi-hole and the display is messed up. Will there be support for the development branch of Pi-hole?**
 
-    No. My Pi-hole, and by extension my PADD, runs in my house with the following goals:
+      No. My Pi-hole, and by extension my PADD, runs in my house with the following goals:
 
-    - don’t screw up the internet for for my work-from-home/VPN setup, and
-    - don’t screw up the internet.
+      - don’t screw up the internet for for my work-from-home/VPN setup, and
+      - don’t screw up the internet.
 
-    For those reasons, PADD will only ever support the latest stable release of Pi-hole.
+      For those reasons, PADD will only ever support the latest stable release of Pi-hole.
 
 6. **What does PADD mean?**
 
