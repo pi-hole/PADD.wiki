@@ -1,4 +1,4 @@
-1. ** *X* is broken, can you fix it?!**
+1. ***X* is broken, can you fix it?!**
     Probably, please create a [new issue](https://github.com/jpmck/PADD/issues/new/choose) on the repo for me to look at it.
 
 2. **Can you add *X* to PADD?**
