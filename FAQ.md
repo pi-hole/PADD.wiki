@@ -1,14 +1,14 @@
 1. ***X* is broken, can you fix it?!**
 
-    Probably… please create a [Bug Report](https://github.com/jpmck/PADD/issues/new?template=bug_report.md) on the repo for me to look at it.
+    No, I’m no longer maintaining PADD.
 
 2. **Can you add *X* to PADD?**
 
-    Maybe… please create a [Feature Request](https://github.com/jpmck/PADD/issues/new?template=feature_request.md) on the repo for me to look at it.
+    No, I’m no longer maintaining PADD.
 
 3. **I think I fixed *X*. Can I add it to PADD?**
 
-    Sure… make a new [Pull Request](https://github.com/jpmck/PADD/pulls) and I’ll take a look.
+    That’s a tricky question. The Raspberry Pi’s that I own are being used for Home Assistant, MagicMirror² and RetroPie. I don’t have the ability to test anything that you might want to PADD.
 
 4. **What screens are supported?**
 
@@ -16,16 +16,7 @@
 
 5. **What version of Pi-hole is supported?**
 
-   Generally speaking, the latest version of Pi-hole at the time the a new version of PADD is released. However, if there is an update to Pi-hole, there is a small chance that PADD may break.
-
-   - **I’m on the beta version of Pi-hole and the display is messed up. Will there be support for the development branch of Pi-hole?**
-
-      No. My Pi-hole, and by extension my PADD, runs in my house with the following goals:
-
-      - don’t screw up the internet for for my work-from-home/VPN setup, and
-      - don’t screw up the internet.
-
-      For those reasons, PADD will only ever support the latest stable release of Pi-hole.
+   The latest version of PADD (v3.2) was working on Pi-hole v5.0. I’m no longer maintaining PADD or keeping up with developments related to Pi-hole, so I can’t assure you that PADD will continue to work with newer versions of Pi-hole.
 
 6. **What does PADD mean?**
 
@@ -38,9 +29,7 @@
 7. **Who are you? How can I get a hold of you?**
 
    ![Jim](https://jpmck.com/img/yournameisjim.png)
+
    Yes, my name is Jim.
 
-   You can send me a message on [Reddit](https://reddit.com/user/jpmck) or send me an email at
-   `jim at jpmck dot com`.
-
-   (**Note:** If you’re experiencing a problem with PADD or would like a feature added, *please just create a [new issue](https://github.com/jpmck/PADD/issues/new/choose) on the repo*!)
+   I’m no longer maintaining PADD. Please don’t reach out to me. (Unless you have a sweet offer for a full-time work-from-home gig making six figures…)
