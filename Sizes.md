@@ -1,6 +1,6 @@
-PADD will display on screens that anywhere from 20x10 characters to over 60x22 characters.
+PADD will display on screens that anywhere from 20x10 characters to over 80x26 characters.
 
-PADD is optimized for a 60x22 character display and will give you the most information at this size. As your screen gets smaller, you’ll be presented with less information… however, you’ll always get the most important details:
+As your screen gets smaller, you’ll be presented with less information… however, you’ll always get the most important details:
 - The status of your Pi-hole (is it online, in need of an update?),
 - How many ads have been blocked,
 - Your hostname and IP, and
@@ -11,8 +11,10 @@ It will also run in the following modes (shown further below):
 - Nano
 - Micro
 - Mini
+- Tiny
 - Slim
 - Regular
+- Mega
 
 ## Sizing Your PADD
 How PADD will display on your screen depends on the size of the screen in *characters*, not *pixels*! PADD doesn’t care if it is running on a 5k Retina display on your $5,000 iMac Pro or on a $5 display you bought on eBay.
@@ -41,16 +43,20 @@ Nano (n) is 24x12 characters.
 
 ### Micro
 ![PADD](https://jpmck.com/img/padd/3micro.png)
-Micro (µ) is 24x12 characters.
+Micro (µ) is 30x16 characters.
 
 ### Mini
 ![PADD](https://jpmck.com/img/padd/4mini.png)
-Mini is 30x16 characters.
+Mini is 40x18 characters.
 Chronometer2’s baby.
+
+### Tiny
+![PADD](https://jpmck.com/img/padd/4mini.png)
+Tiny is 53x20 characters.
 
 ### Slim
 ![PADD](https://jpmck.com/img/padd/5slim.png)
-Slim is 60x20 characters.
+Slim is 60x21 characters.
 
 Slim should be helpful for some users with with screens that are a little short (see the cut off logo [here](https://imgur.com/a/AU4IO1e) for example.)
 
@@ -59,3 +65,7 @@ Slim should be helpful for some users with with screens that are a little short 
 Regular is 60x22 characters.
 
 The OG Chronometer2! Regular takes up the entire screen on a 3.5" Adafruit PiTFT using the Terminus font at 8x14.
+
+### Mega
+![PADD](https://jpmck.com/img/padd/6regular.png)
+Mega is 80x26 characters.
